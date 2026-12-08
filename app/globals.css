@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --ink: #16181d;
+  --muted: #4a4d55;
+  --subtle: #6a6d75;
+  --line: #e2e2dc;
+  --line-strong: #d4d4cc;
+  --ground: #f6f6f3;
+  --accent: #2448c7;
+  --ok: #0f6b40;
+  --ok-bg: #e7f4ec;
+  --ok-line: #9ed3b4;
+  --bad: #b42318;
+  --bad-bg: #fdedeb;
+  --bad-line: #f2c4bf;
+  --warn: #8a5a00;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+a { color: var(--accent); }
+a:hover { color: #16308f; }
+code { font-family: var(--mono); font-size: 0.92em; }
+button { font: inherit; cursor: pointer; }
+input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 32px; border-bottom: 1px solid var(--line); background: #fff; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { width: 28px; height: 28px; border-radius: 7px; background: var(--ink); display: inline-flex; align-items: center; justify-content: center; }
+.brand-name { font-weight: 700; font-size: 17px; }
+.pill { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 99px; background: #eef1fb; color: var(--accent); }
+.nav { display: flex; align-items: center; gap: 20px; font-size: 14px; }
+.lang { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+.lang button { border: 0; background: #fff; padding: 6px 10px; font-size: 13px; font-weight: 600; color: var(--muted); min-height: 32px; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+
+.main { width: 100%; max-width: 1200px; margin: 0 auto; padding: 36px 32px 48px; flex: 1; }
+h1 { margin: 0 0 8px; font-size: clamp(26px, 3.2vw, 34px); line-height: 1.15; letter-spacing: -0.02em; }
+.subtitle { margin: 0 0 24px; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 760px; }
+
+.examples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; font-size: 13px; color: var(--muted); }
+.examples button { font-size: 13px; padding: 8px 12px; min-height: 36px; border-radius: 8px; border: 1px solid var(--line-strong); background: #fff; color: var(--ink); }
+.examples button:hover { border-color: var(--ink); }
+
+.columns { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px; }
+.form { flex: 1 1 420px; min-width: 0; padding: 24px; gap: 16px; }
+.results { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field label, .label { font-size: 13px; font-weight: 600; }
+.req { color: var(--bad); }
+.field input { font: inherit; font-size: 15px; padding: 11px 12px; border: 1px solid var(--line-strong); border-radius: 8px; min-width: 0; width: 100%; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hint { margin: 0; font-size: 13px; line-height: 1.5; color: var(--subtle); }
+
+.status { border-radius: 14px; border: 2px solid var(--line); background: #fff; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+.status-ok { border-color: var(--ok-line); background: var(--ok-bg); --st: var(--ok); }
+.status-bad { border-color: var(--bad-line); background: var(--bad-bg); --st: var(--bad); }
+.status-empty { --st: var(--subtle); }
+.status-head { display: flex; align-items: center; gap: 12px; }
+.status-icon { width: 40px; height: 40px; flex: none; border-radius: 99px; background: var(--st); display: inline-flex; align-items: center; justify-content: center; }
+.status-title { font-size: 20px; font-weight: 700; color: var(--st); }
+.status-channel { font-size: 14px; color: #33363d; margin-top: 2px; }
+.why { margin: 0; font-size: 14px; line-height: 1.5; color: #33363d; }
+.fix { font-size: 14px; line-height: 1.5; padding: 10px 12px; border-radius: 8px; background: #fff; border: 1px solid var(--bad-line); }
+.fix code { font-weight: 500; }
+
+.url-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.copy { font-size: 13px; font-weight: 600; padding: 8px 14px; min-height: 36px; border-radius: 8px; border: 0; background: var(--ink); color: #fff; }
+.copy:disabled { opacity: 0.4; cursor: not-allowed; }
+.final-url { font-family: var(--mono); font-size: 13px; line-height: 1.6; word-break: break-all; background: var(--ground); border-radius: 8px; padding: 12px 14px; }
+.corrections ul { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.corrections li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+.c-field { color: var(--subtle); min-width: 96px; }
+.c-from { text-decoration: line-through; color: var(--warn); }
+.c-to { color: var(--ok); font-weight: 500; }
+.warn { margin: 0; font-size: 13px; line-height: 1.5; color: var(--warn); }
+
+.cheatsheet { margin-top: 36px; }
+.cheatsheet h2 { margin: 0 0 12px; font-size: 20px; }
+.cheat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.cheat { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.cheat-name { font-weight: 600; font-size: 14px; }
+.cheat-values { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
+.foot { margin: 12px 0 0; font-size: 12px; color: var(--subtle); }
+.footer { padding: 20px 32px; border-top: 1px solid var(--line); font-size: 13px; color: var(--subtle); text-align: center; }
+
+@media (max-width: 560px) {
+  .topbar, .main { padding-left: 16px; padding-right: 16px; }
+  .grid2 { grid-template-columns: minmax(0, 1fr); }
+}
