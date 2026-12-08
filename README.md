@@ -2,6 +2,8 @@
 
 **Stop finding out in GA4 that your campaign landed in _Unassigned_.**
 
+**Live:** https://utm-check-ga4.vercel.app
+
 A UTM builder that tells you, before launch, which **GA4 default channel group** your campaign URL will be classified into — and fixes the formatting for you.
 
 🇪🇸 [Versión en español más abajo](#español)
