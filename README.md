@@ -1,8 +1,12 @@
 # UTM Check · GA4
 
+[![CI](https://github.com/pablo-uruena/utm-check-ga4/actions/workflows/ci.yml/badge.svg)](https://github.com/pablo-uruena/utm-check-ga4/actions/workflows/ci.yml)
+
 **Stop finding out in GA4 that your campaign landed in _Unassigned_.**
 
 **Live:** https://utm-check-ga4.vercel.app
+
+![UTM Check: a medium GA4 doesn't recognize turns red, the fix turns it green](docs/demo.gif)
 
 A UTM builder that tells you, before launch, which **GA4 default channel group** your campaign URL will be classified into — and fixes the formatting for you.
 
