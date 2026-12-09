@@ -4,7 +4,7 @@
 
 **Stop finding out in GA4 that your campaign landed in _Unassigned_.**
 
-**Live:** https://utm-check-ga4.vercel.app
+**Live:** https://utm.analyticsmaniac.com
 
 ![UTM Check: a medium GA4 doesn't recognize turns red, the fix turns it green](docs/demo.gif)
 
