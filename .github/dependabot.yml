@@ -15,6 +15,10 @@ updates:
     groups:
       npm-minor-and-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # Los tipos de Node van con la versión de Node que usamos (24), no con la última.
+      - dependency-name: "@types/node"
+        versions: [">=25.0.0"]
 
   # Acciones de GitHub de los workflows (checkout, setup-node…): todas en una PR.
   - package-ecosystem: "github-actions"
